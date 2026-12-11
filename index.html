@@ -39,7 +39,7 @@ h1,h2,.serif{font-family:Merriweather,Georgia,serif;font-weight:900;line-height:
 .card h2{font-size:26px;margin-bottom:6px}
 .card p.note{color:var(--muted);font-size:14.5px;margin-bottom:14px}
 .formbox{background:#fff;border-radius:10px;padding:6px 4px 0;overflow:hidden}
-.formbox iframe{width:100%;height:330px;border:none;display:block}
+.formbox .ml-embedded{width:100%}
 .fine{font-size:12.5px;color:#8C8C8C;margin-top:12px;text-align:center}
 .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -78,6 +78,15 @@ body{font-size:16px}
 .final .box{padding:34px 26px}
 }
 </style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2862171');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <section class="hero">
@@ -99,8 +108,7 @@ body{font-size:16px}
 <h2>Join My Strongman Secrets</h2>
 <p class="note">Pop your name and email in. It's free.</p>
 <div class="formbox">
-<iframe src="https://api.leadconnectorhq.com/widget/form/r6wKUL5Ybgvvyjz3QsiR" id="inline-r6wKUL5Ybgvvyjz3QsiR" data-layout="{'id':'INLINE'}" data-form-id="r6wKUL5Ybgvvyjz3QsiR" data-form-name="BLG Strength – Email List" title="Join Ben Glasscock's email list"></iframe>
-<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<div class="ml-embedded" data-form="ZKfQUe"></div>
 </div>
 <p class="fine">No spam. Unsubscribe any time.</p>
 </div>
